@@ -1,0 +1,75 @@
+[2025-08-02T07:45:48.821Z] [INFO] Server is running on port 3000
+[2025-08-02T07:45:48.821Z] [INFO] Bot is starting...
+[2025-08-02T07:46:16.085Z] [INFO] Shutting down bot...
+[2025-08-02T07:47:57.100Z] [INFO] Server is running on port 3000
+[2025-08-02T07:47:57.100Z] [INFO] Bot is starting...
+[2025-08-02T07:48:05.215Z] [INFO] Shutting down bot...
+[2025-08-02T07:53:12.392Z] [INFO] Server is running on port 3000
+[2025-08-02T07:53:12.393Z] [INFO] Bot is starting...
+[2025-08-02T07:54:39.908Z] [INFO] Received message from anton1oanton1o (8042800370): /start
+[2025-08-02T07:54:55.389Z] [INFO] Received message from anton1oanton1o (8042800370): /help
+[2025-08-02T07:57:04.413Z] [INFO] Shutting down bot...
+[2025-08-10T12:53:55.186Z] [INFO] Server is running on port 3000
+[2025-08-10T12:53:55.187Z] [INFO] Bot is starting...
+[2025-08-10T12:54:17.225Z] [INFO] Received message from anton1oanton1o (8042800370): /start
+[2025-08-10T12:56:45.901Z] [INFO] Received message from anton1oanton1o (8042800370): 59001431004101
+[2025-08-10T12:56:45.980Z] [INFO] Tracking shipment: 59001431004101 with phone: 
+[2025-08-10T12:57:17.317Z] [INFO] Received message from anton1oanton1o (8042800370): 59001431004101-380969272702
+[2025-08-10T12:57:17.373Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:00:18.972Z] [INFO] Shutting down bot...
+[2025-08-10T13:04:36.343Z] [INFO] Server is running on port 3000
+[2025-08-10T13:04:36.343Z] [INFO] Bot is starting...
+[2025-08-10T13:04:46.871Z] [INFO] Received message from anton1oanton1o (8042800370): 59001431004101-380969272702
+[2025-08-10T13:04:46.920Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:04:48.753Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:04:48.801Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:05:09.887Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:05:09.995Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:05:23.378Z] [INFO] Shutting down bot...
+[2025-08-10T13:06:43.340Z] [INFO] Server is running on port 3000
+[2025-08-10T13:06:43.341Z] [INFO] Bot is starting...
+[2025-08-10T13:06:49.314Z] [INFO] Received message from anton1oanton1o (8042800370): 59001431004101-380969272702
+[2025-08-10T13:06:49.480Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:06:50.842Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:06:50.889Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:07:00.081Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:07:00.128Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:07:06.268Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:07:06.320Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:07:52.979Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:07:53.045Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:07:54.940Z] [INFO] Shutting down bot...
+[2025-08-10T13:08:02.396Z] [INFO] Server is running on port 3000
+[2025-08-10T13:08:02.396Z] [INFO] Bot is starting...
+[2025-08-10T13:08:06.312Z] [INFO] Received message from anton1oanton1o (8042800370): 59001431004101-380969272702
+[2025-08-10T13:08:06.358Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:08:08.020Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:08:08.087Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:08:14.433Z] [INFO] Server is running on port 3000
+[2025-08-10T13:08:14.433Z] [INFO] Bot is starting...
+[2025-08-10T13:08:16.717Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:08:16.852Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:08:29.442Z] [INFO] Server is running on port 3000
+[2025-08-10T13:08:29.442Z] [INFO] Bot is starting...
+[2025-08-10T13:08:31.208Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:08:31.332Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:08:31.433Z] [INFO] Дані вже актуальні
+[2025-08-10T13:08:43.003Z] [INFO] Server is running on port 3000
+[2025-08-10T13:08:43.003Z] [INFO] Bot is starting...
+[2025-08-10T13:09:28.330Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:09:28.376Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:09:53.049Z] [INFO] Server is running on port 3000
+[2025-08-10T13:09:53.049Z] [INFO] Bot is starting...
+[2025-08-10T13:09:55.217Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:09:55.282Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:11:17.955Z] [INFO] Server is running on port 3000
+[2025-08-10T13:11:17.955Z] [INFO] Bot is starting...
+[2025-08-10T13:11:25.059Z] [INFO] Server is running on port 3000
+[2025-08-10T13:11:25.059Z] [INFO] Bot is starting...
+[2025-08-10T13:11:30.630Z] [INFO] Server is running on port 3000
+[2025-08-10T13:11:30.631Z] [INFO] Bot is starting...
+[2025-08-10T13:11:31.240Z] [INFO] Server is running on port 3000
+[2025-08-10T13:11:31.241Z] [INFO] Bot is starting...
+[2025-08-10T13:11:36.244Z] [INFO] Received callback query from anton1oanton1o (8042800370): refresh|59001431004101|380969272702
+[2025-08-10T13:11:36.245Z] [INFO] Tracking shipment: 59001431004101 with phone: 380969272702
+[2025-08-10T13:11:51.476Z] [INFO] Shutting down bot...
